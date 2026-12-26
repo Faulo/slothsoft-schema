@@ -37,5 +37,9 @@ class SchemaParameterFilter extends AbstractMapParameterFilter {
             'version' => new StringSanitizer()
         ];
     }
+    
+    public function bindArguments(array $sanitized): SchemaArguments {
+        return new SchemaArguments($sanitized['schema'], $sanitized['version']);
+    }
 }
 

@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.7.6] - 2026-12-26
+
+### Changed
+
+- Require Farah 2.0.0-RC1 or newer in the 2.x series and use its typed arguments for schema assets.
+- Run the test suite with Farah Testing 2 and PHPUnit 10.5.
+- Check out submodules recursively and use non-thread-safe PHP in GitHub CI.
+
 ## [1.7.5] - 2026-11-07
 
 ### Fixed
@@ -465,7 +473,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Schema version information and manifest generation, HTML documentation, and XML example generation.
 - Schema Versioning Schema 1.0 and English and German documentation dictionaries.
 
-[Unreleased]: https://github.com/Faulo/slothsoft-schema/compare/1.7.5...HEAD
+[Unreleased]: https://github.com/Faulo/slothsoft-schema/compare/1.7.6...HEAD
+[1.7.6]: https://github.com/Faulo/slothsoft-schema/compare/1.7.5...1.7.6
 [1.7.5]: https://github.com/Faulo/slothsoft-schema/compare/1.7.4...1.7.5
 [1.7.4]: https://github.com/Faulo/slothsoft-schema/compare/1.7.3...1.7.4
 [1.7.3]: https://github.com/Faulo/slothsoft-schema/compare/1.7.2...1.7.3

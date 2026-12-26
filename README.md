@@ -7,3 +7,11 @@ Schema Module
 [![license badge](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 A farah module for processing XML Schema files.
+
+## Installation
+
+Schema 1.7.6 requires Farah 2. While Farah 2 is available only as a release candidate, require it explicitly in your project's Composer dependencies.
+
+```sh
+composer require 'slothsoft/schema:^1.7.6' 'slothsoft/farah:^2.0.0-RC1'
+```

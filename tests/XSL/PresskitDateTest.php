@@ -3,6 +3,7 @@ declare(strict_types = 1);
 
 namespace Slothsoft\Schema\XSL;
 
+use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use DOMDocument;
 use DOMElement;
@@ -23,10 +24,7 @@ class PresskitDateTest extends TestCase {
     </xsl:stylesheet>
     EOT;
     
-    /**
-     *
-     * @dataProvider provideDateTransformations
-     */
+    #[DataProvider('provideDateTransformations')]
     public function testDateTransformation(string $inputXml, string $expectedOutput): void {
         $this->assertMatchesXML($expectedOutput, $this->transform($inputXml));
     }
