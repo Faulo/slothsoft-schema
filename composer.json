@@ -16,10 +16,10 @@
         "slothsoft/farah": "^2.1.0"
     },
     "require-dev": {
-        "phpunit/phpunit": "^10.5.67 || ^11.5.58 || ^12.5.52 || ^13.5.7",
-        "phpstan/phpstan": "^2.4.1",
         "ext-xsl": "*",
         "ext-libxml": "*",
+        "phpunit/phpunit": "^10.5.67 || ^11.5.58 || ^12.5.52 || ^13.5.7",
+        "phpstan/phpstan": "^2.4.1",
         "symfony/polyfill-php83": "^1.44.1",
         "slothsoft/farah-testing": "^2.0.0"
     },
