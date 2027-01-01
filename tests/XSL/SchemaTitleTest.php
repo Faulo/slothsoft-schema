@@ -5,14 +5,13 @@ namespace Slothsoft\Schema\XSL;
 
 use DOMDocument;
 use DOMXPath;
+use PHPUnit\Framework\Attributes\RunInSeparateProcess;
 use PHPUnit\Framework\TestCase;
 use XSLTProcessor;
 
 final class SchemaTitleTest extends TestCase {
     
-    /**
-     * @runInSeparateProcess
-     */
+    #[RunInSeparateProcess]
     public function testDocumentTitleKeepsTranslationWithoutHeadingLink(): void {
         $source = new DOMDocument();
         $source->loadXML('<data><item name="schema-info"><schema xmlns:ssv="http://schema.slothsoft.net/schema/versioning"><ssv:info><ssv:name>Editor &amp; tools</ssv:name><ssv:version>0.4</ssv:version><ssv:revision>R20261107</ssv:revision></ssv:info></schema></item></data>');

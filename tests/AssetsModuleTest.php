@@ -4,6 +4,7 @@ declare(strict_types = 1);
 namespace Slothsoft\Schema;
 
 use DOMXPath;
+use PHPUnit\Framework\Attributes\RunInSeparateProcess;
 use Slothsoft\Core\DOMHelper;
 use Slothsoft\Farah\FarahUrl\FarahUrl;
 use Slothsoft\Farah\FarahUrl\FarahUrlAuthority;
@@ -16,7 +17,7 @@ class AssetsModuleTest extends AbstractModuleTest {
         return FarahUrlAuthority::createFromVendorAndModule('slothsoft', 'schema');
     }
     
-    /** @runInSeparateProcess */
+    #[RunInSeparateProcess]
     public function testSchemaInfoListsVersionsNewestFirstWhenVersionIsOmitted(): void {
         $url = FarahUrl::createFromReference('farah://slothsoft@schema/api/info?schema=farah%3A%2F%2Fslothsoft%40schema%2Fschema%2Fpresskit#xml');
         $result = Module::resolveToResult($url);
@@ -30,7 +31,7 @@ class AssetsModuleTest extends AbstractModuleTest {
         $this->assertSame('1.0', $xpath->evaluate('string(/schema-info/ssv:info[2]/ssv:version)'));
     }
     
-    /** @runInSeparateProcess */
+    #[RunInSeparateProcess]
     public function testSchemaManifestUsesTheRequestedVersion(): void {
         $url = FarahUrl::createFromReference('farah://slothsoft@schema/api/manifest?schema=farah%3A%2F%2Fslothsoft%40schema%2Fschema%2Fpresskit&version=1.1#xml');
         $result = Module::resolveToResult($url);

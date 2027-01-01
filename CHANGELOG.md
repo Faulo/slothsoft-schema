@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.7.7] - 2027-01-01
+
+### Changed
+
+- Require stable Farah 2.x from 2.1.0 and Core 1.x from 1.18.0. Projects can install Schema with Composer's default stability settings.
+- Use Farah Testing 2 and PHPUnit 10–13. Preserve process isolation for the schema API and document title tests across all supported PHPUnit versions.
+
 ## [1.7.6] - 2026-12-26
 
 ### Changed
@@ -473,7 +480,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Schema version information and manifest generation, HTML documentation, and XML example generation.
 - Schema Versioning Schema 1.0 and English and German documentation dictionaries.
 
-[Unreleased]: https://github.com/Faulo/slothsoft-schema/compare/1.7.6...HEAD
+[Unreleased]: https://github.com/Faulo/slothsoft-schema/compare/1.7.7...HEAD
+[1.7.7]: https://github.com/Faulo/slothsoft-schema/compare/1.7.6...1.7.7
 [1.7.6]: https://github.com/Faulo/slothsoft-schema/compare/1.7.5...1.7.6
 [1.7.5]: https://github.com/Faulo/slothsoft-schema/compare/1.7.4...1.7.5
 [1.7.4]: https://github.com/Faulo/slothsoft-schema/compare/1.7.3...1.7.4

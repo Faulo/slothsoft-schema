@@ -10,8 +10,8 @@ A farah module for processing XML Schema files.
 
 ## Installation
 
-Schema 1.7.6 requires Farah 2. While Farah 2 is available only as a release candidate, require it explicitly in your project's Composer dependencies.
+Schema 1.7.7 requires PHP 8.2 or newer. Composer installs Farah (`^2.1`) and Core (`^1.18`) automatically.
 
 ```sh
-composer require 'slothsoft/schema:^1.7.6' 'slothsoft/farah:^2.0.0-RC1'
+composer require 'slothsoft/schema:^1.7.7'
 ```

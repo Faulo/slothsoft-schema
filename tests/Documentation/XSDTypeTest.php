@@ -1,7 +1,9 @@
 <?php
 declare(strict_types = 1);
+
 namespace Slothsoft\Schema\Documentation;
 
+use PHPUnit\Framework\Attributes\Test;
 use PHPUnit\Framework\TestCase;
 
 /**
@@ -9,11 +11,14 @@ use PHPUnit\Framework\TestCase;
  *
  * @see XSDType
  *
+ * @internal
+ *
  * @todo auto-generated
  */
 final class XSDTypeTest extends TestCase {
     
+    #[Test]
     public function testClassExists(): void {
-        $this->assertTrue(class_exists(XSDType::class), "Failed to load class 'Slothsoft\Schema\Documentation\XSDType'!");
+        $this->assertTrue(class_exists(XSDType::class), 'Failed to load class ' . XSDType::class . '.');
     }
 }
